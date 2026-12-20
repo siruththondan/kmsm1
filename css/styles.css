@@ -175,7 +175,7 @@ sup, sub { line-height: 0; }
 figure { margin: 1.8em 0; text-align: center; }
 figure img { display: inline-block; max-height: 90vh; width: auto; }
 :root:not([data-theme="night"]) figure img { mix-blend-mode: multiply; }
-:root[data-theme="night"] figure img { filter: brightness(.86) contrast(1.05); }
+:root[data-theme="night"] figure img { filter: invert(1) hue-rotate(180deg) brightness(.86); mix-blend-mode: screen; }
 figure figcaption { margin-top: .4em; font: 14px/1.5 var(--ui); color: var(--muted); }
 
 /* page markers: print-page numbers, muted, never part of copied text */
@@ -370,7 +370,7 @@ dialog.tblx { width: 100vw; height: 100vh; max-width: none; max-height: none; ma
 .orn-svg { display: block; width: 120px; height: 14px; margin: 1.1rem auto 2.4rem; color: var(--muted); }
 .text > .orn-svg { margin: 1.2rem 0 2.6rem; padding: 0 clamp(.25rem, 4vw, 3rem); box-sizing: content-box; }
 
-.sheet { position: relative; margin: 0 0 2.4rem; padding: 0 clamp(.25rem, 4vw, 3rem); }
+.sheet { position: relative; background: var(--bg);   /* own backdrop: content-visibility isolates the sheet, so figure multiply-blend needs it */ margin: 0 0 2.4rem; padding: 0 clamp(.25rem, 4vw, 3rem); }
 .sheet::after { display: none; }
 :root[data-paper="on"] .text { max-width: calc(210mm + 2rem); }
 :root[data-paper="on"] .sheet {
@@ -400,9 +400,10 @@ dialog.tblx { width: 100vw; height: 100vh; max-width: none; max-height: none; ma
   font-family: "BookTamil", "BookDeva", "BookLatin", sans-serif; color: var(--ink); line-height: normal; font-size: 12pt; }
 .fpage .l { position: absolute; white-space: nowrap; }
 .fpage .l.c { text-align: center; } .fpage .l.r { text-align: right; }
+.fpage { background: var(--bg); }   /* transform (scaleFax) isolates it: multiply-blended figures need this backdrop */
 .fpage .fig { position: absolute; object-fit: contain; }
 :root:not([data-theme="night"]) .fpage .fig { mix-blend-mode: multiply; }
-:root[data-theme="night"] .fpage .fig { filter: invert(.86) hue-rotate(180deg); }
+:root[data-theme="night"] .fpage .fig { filter: invert(1) hue-rotate(180deg) brightness(.86); mix-blend-mode: screen; }
 .fpage .hd { margin: 0; font: inherit; font-weight: 700; }
 .fpage b { font-weight: 700; }
 .fpage .fr sup, .fpage .fr sub { font-size: .6em; }
