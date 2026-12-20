@@ -1,0 +1,430 @@
+{
+ "title": "கருணாமிர்த சாகரம்",
+ "subtitle": "முதற் புத்தகம் — சுருதிகளைக் குறித்துச் சொல்வது",
+ "title_en": "Karunamirtha Sagaram, Book I: On Srutis",
+ "series_en": "A Treatise on Music, or Isai-Tamil",
+ "author": "மு. ஆபிரகாம் பண்டிதர்",
+ "author_en": "M. Abraham Pandither",
+ "place_year": "தஞ்சாவூர் · 1917",
+ "edition_note": "Digitized edition, 2026. Text transcribed from the 1917 print; page numbers in the text follow the printed book.",
+ "site_url": "https://siruththondan.in/kmsm1/",
+ "contact": "admin@siruththondan.in",
+ "tva": {
+  "name": "Tamil Virtual Academy (TVA)",
+  "name_ta": "தமிழ் இணையக் கல்விக்கழகம்",
+  "url": "https://tamildigitallibrary.in/Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-10388-%E0%AE%95%E0%AE%B0%E0%AF%81%E0%AE%A3%E0%AE%BE%E0%AE%AE%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%9A%E0%AE%BE%E0%AE%95%E0%AE%B0%E0%AE%AE%E0%AF%8D-%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B1%E0%AF%8D%20%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%95%E0%AE%AE%E0%AF%8D#book/"
+ },
+ "downloads": [
+  {
+   "id": "pdf",
+   "label": "Download Digitized Edition",
+   "format": "PDF",
+   "href": "https://github.com/siruththondan/kmsm1/releases/download/v1.0/karunamirtha-sagaram-book1.pdf",
+   "size": "51 MB"
+  },
+  {
+   "id": "epub",
+   "label": "EPUB",
+   "format": "EPUB",
+   "href": "https://github.com/siruththondan/kmsm1/releases/download/v1.0/karunamirtha-sagaram-book1.epub",
+   "size": "15 MB"
+  }
+ ],
+ "parts": [
+  {
+   "id": "front",
+   "title": "முன்பகுதி",
+   "title_en": "Front matter"
+  },
+  {
+   "id": "p1",
+   "title": "முதல் பாகம் — இந்திய சங்கீத சரித்திரச் சுருக்கம்",
+   "title_en": "Part 1 · A short history of Indian music"
+  },
+  {
+   "id": "p2",
+   "title": "இரண்டாம் பாகம் — இருபத்திரண்டு சுருதிகள்",
+   "title_en": "Part 2 · The twenty-two srutis"
+  },
+  {
+   "id": "p3",
+   "title": "மூன்றாம் பாகம் — இசைத்தமிழ்ச் சுருதிகள்",
+   "title_en": "Part 3 · The srutis of Isai-Tamil"
+  },
+  {
+   "id": "p4",
+   "title": "நான்காம் பாகம் — கர்நாடக சங்கீதத்தின் சுருதிகள்",
+   "title_en": "Part 4 · The srutis of Karnatic music"
+  },
+  {
+   "id": "back",
+   "title": "பின்பகுதி",
+   "title_en": "Back matter"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "title",
+   "part": "front",
+   "file": "01-title.html",
+   "title": "தலைப்புப் பக்கங்களும் முக்கிய குறிப்புகளும்",
+   "start": 1,
+   "end": 5,
+   "label_start": "",
+   "label_end": ""
+  },
+  {
+   "n": 2,
+   "slug": "preface",
+   "part": "front",
+   "file": "02-preface.html",
+   "title": "முகவுரை",
+   "start": 6,
+   "end": 25,
+   "label_start": "2",
+   "label_end": "20"
+  },
+  {
+   "n": 3,
+   "slug": "contents",
+   "part": "front",
+   "file": "03-contents.html",
+   "title": "பொருளடக்கம் (அச்சுப் பிரதியின்படி)",
+   "start": 26,
+   "end": 47,
+   "label_start": "22",
+   "label_end": "42"
+  },
+  {
+   "n": 4,
+   "slug": "glossary",
+   "part": "front",
+   "file": "04-glossary.html",
+   "title": "அரும்பத விளக்கம்",
+   "start": 48,
+   "end": 58,
+   "label_start": "44",
+   "label_end": "53--"
+  },
+  {
+   "n": 5,
+   "slug": "payiram",
+   "part": "front",
+   "file": "05-payiram.html",
+   "title": "பாயிரமும் கனவான்களின் அபிப்பிராயங்களும்",
+   "start": 59,
+   "end": 127,
+   "label_start": "55",
+   "label_end": "122"
+  },
+  {
+   "n": 6,
+   "slug": "p1-1",
+   "part": "p1",
+   "file": "06-p1-1.html",
+   "title": "I. சங்கீதத்தின் பெருமையும் அதன் உற்பத்தியும்.",
+   "start": 128,
+   "end": 135,
+   "label_start": "4",
+   "label_end": "8"
+  },
+  {
+   "n": 7,
+   "slug": "p1-2",
+   "part": "p1",
+   "file": "07-p1-2.html",
+   "title": "II. சங்கீதம் பூர்வமாயுள்ளதேன்பதற்குச் சத்தியவேத ஆதாரமும் அக்காலத்தில் வழங்கி வந்த சங்கீத வாத்தியங்களும்.",
+   "start": 136,
+   "end": 144,
+   "label_start": "9",
+   "label_end": "17"
+  },
+  {
+   "n": 8,
+   "slug": "p1-3",
+   "part": "p1",
+   "file": "08-p1-3.html",
+   "title": "III. ஜலப்பிரளயத்தால் அழிக்கப்பட்ட தமிழ் நாடுகளும் கலைகளும்.",
+   "start": 145,
+   "end": 165,
+   "label_start": "18",
+   "label_end": "38"
+  },
+  {
+   "n": 9,
+   "slug": "p1-4",
+   "part": "p1",
+   "file": "09-p1-4.html",
+   "title": "IV. தமிழ்ப்பாஷையினது தோன்மை.",
+   "start": 166,
+   "end": 236,
+   "label_start": "39",
+   "label_end": "108"
+  },
+  {
+   "n": 10,
+   "slug": "p1-5",
+   "part": "p1",
+   "file": "10-p1-5.html",
+   "title": "V. இந்தியசங்கீதத்தைப்பற்றிப் பலர் சொல்லும் வெவ்வேறு அபிப்பிராயம்.",
+   "start": 237,
+   "end": 271,
+   "label_start": "109",
+   "label_end": "143"
+  },
+  {
+   "n": 11,
+   "slug": "p1-6",
+   "part": "p1",
+   "file": "11-p1-6.html",
+   "title": "VI. தென்னிந்திய சங்கீதத்தை அப்பியாசித்து வந்தவர்களைப்பற்றிய சில குறிப்புகள்.",
+   "start": 272,
+   "end": 362,
+   "label_start": "144",
+   "label_end": "234"
+  },
+  {
+   "n": 12,
+   "slug": "p1-7",
+   "part": "p1",
+   "file": "12-p1-7.html",
+   "title": "VII. சங்கீத வித்தியா மகாஜனசங்கம், தஞ்சை.",
+   "start": 363,
+   "end": 408,
+   "label_start": "235",
+   "label_end": "275"
+  },
+  {
+   "n": 13,
+   "slug": "p2-0",
+   "part": "p2",
+   "file": "13-p2-0.html",
+   "title": "தொடக்கம் — சங்கீத ரத்னாகரம்",
+   "start": 409,
+   "end": 414,
+   "label_start": "36",
+   "label_end": "282"
+  },
+  {
+   "n": 14,
+   "slug": "p2-1",
+   "part": "p2",
+   "file": "14-p2-1.html",
+   "title": "I. சாரங்கர் சுருதி முறைப்படி அளவில் ஒத்திருக்கும் முதல் வகுப்பு.",
+   "start": 415,
+   "end": 422,
+   "label_start": "283",
+   "label_end": "290"
+  },
+  {
+   "n": 15,
+   "slug": "p2-2",
+   "part": "p2",
+   "file": "15-p2-2.html",
+   "title": "II. சாரங்கர் சுருதிமுறைப்படி இந்துஸ்தானி கீதம் இருக்கிறதென்று சொல்லும் இரண்டாம் வகுப்பு.",
+   "start": 423,
+   "end": 444,
+   "label_start": "291",
+   "label_end": "312"
+  },
+  {
+   "n": 16,
+   "slug": "p2-3",
+   "part": "p2",
+   "file": "16-p2-3.html",
+   "title": "III. சாரங்கர் சுருதி முறைப்படி தென்னிந்திய சங்கீதம் இருக்கிறதென்று சொல்லும் மூன்றாம் வகுப்பார்.",
+   "start": 445,
+   "end": 604,
+   "label_start": "313",
+   "label_end": "470"
+  },
+  {
+   "n": 17,
+   "slug": "p2-4",
+   "part": "p2",
+   "file": "17-p2-4.html",
+   "title": "IV. சாரங்கதேவர் சுருதி முறை.",
+   "start": 605,
+   "end": 648,
+   "label_start": "471",
+   "label_end": "513"
+  },
+  {
+   "n": 18,
+   "slug": "p3-0",
+   "part": "p3",
+   "file": "18-p3-0.html",
+   "title": "தொடக்கமும் இப்பகுதியின் விஷயங்களும்",
+   "start": 649,
+   "end": 659,
+   "label_start": "518",
+   "label_end": "525"
+  },
+  {
+   "n": 19,
+   "slug": "p3-1",
+   "part": "p3",
+   "file": "19-p3-1.html",
+   "title": "I. இசைத் தமிழில் வழங்கிவருகிற சுரங்களும் சுருதிகளும் இன்னின்னவையென்று (நூற்படி) சொல்லும் பூர்வ முறை.",
+   "start": 660,
+   "end": 712,
+   "label_start": "526",
+   "label_end": "578"
+  },
+  {
+   "n": 20,
+   "slug": "p3-2",
+   "part": "p3",
+   "file": "20-p3-2.html",
+   "title": "II. பண்டைத் தமிழ்மக்கள் தேர்ச்சிப்பெற்றிருந்த இசைத்தமிழில் வழங்கிவந்த சில கலைகளின் விபரம்.",
+   "start": 713,
+   "end": 746,
+   "label_start": "579",
+   "label_end": "612"
+  },
+  {
+   "n": 21,
+   "slug": "p3-3",
+   "part": "p3",
+   "file": "21-p3-3.html",
+   "title": "III. பூர்வகாலத்தில் தமிழ்நாட்டில் வழங்கிவந்த இராகங்களின் தொகை.",
+   "start": 747,
+   "end": 782,
+   "label_start": "613",
+   "label_end": "648"
+  },
+  {
+   "n": 22,
+   "slug": "p3-4",
+   "part": "p3",
+   "file": "22-p3-4.html",
+   "title": "IV. தென்னிந்திய சங்கீதத்தில் வழங்கிவரும் சுருதிகள் இத்தனை என்று சொல்லும் பூர்வ நூல்களின் மறைப்பும் அம் மறைப்பு நீங்கிய முறையும்.",
+   "start": 783,
+   "end": 902,
+   "label_start": "649",
+   "label_end": "768"
+  },
+  {
+   "n": 23,
+   "slug": "p4-0",
+   "part": "p4",
+   "file": "23-p4-0.html",
+   "title": "தொடக்கம்",
+   "start": 903,
+   "end": 917,
+   "label_start": "97",
+   "label_end": "783"
+  },
+  {
+   "n": 24,
+   "slug": "p4-1",
+   "part": "p4",
+   "file": "24-p4-1.html",
+   "title": "I. மனுடனும் யாழும்.",
+   "start": 918,
+   "end": 947,
+   "label_start": "784",
+   "label_end": "812"
+  },
+  {
+   "n": 25,
+   "slug": "p4-2",
+   "part": "p4",
+   "file": "25-p4-2.html",
+   "title": "II. சுரங்கள் சுருதிகள் நுட்பமான சுருதிகள் ஆகிய இவைகளின் கணிதமும் அவைகள் வழங்கிவரும் பண்களும்.",
+   "start": 948,
+   "end": 1051,
+   "label_start": "813",
+   "label_end": "915"
+  },
+  {
+   "n": 26,
+   "slug": "p4-3",
+   "part": "p4",
+   "file": "26-p4-3.html",
+   "title": "III. தமிழ் நாட்டில் அரசாட்சி செய்துவந்த பாண்டிய அரசர்கள் முத்தமிழையும் ஆதரித்து வந்தார்கள் என்பதைக் காட்டும் சில சாசனங்கள்.",
+   "start": 1052,
+   "end": 1072,
+   "label_start": "916",
+   "label_end": "936"
+  },
+  {
+   "n": 27,
+   "slug": "p4-4",
+   "part": "p4",
+   "file": "27-p4-4.html",
+   "title": "IV. இந்திய சங்கீதத்தையும் இந்தியாவையும் பற்றிச் சொல்லப்படும் சில முக்கிய குறிப்புகள்.",
+   "start": 1073,
+   "end": 1120,
+   "label_start": "937",
+   "label_end": "982a"
+  },
+  {
+   "n": 28,
+   "slug": "p4-5",
+   "part": "p4",
+   "file": "28-p4-5.html",
+   "title": "பரோடா ஆல் இந்திய சங்கீத கான்பரென்ஸும் பத்திரிகைகளின் அபிப்பிராயங்களும்",
+   "start": 1121,
+   "end": 1151,
+   "label_start": "983",
+   "label_end": "1013"
+  },
+  {
+   "n": 29,
+   "slug": "p4-6",
+   "part": "p4",
+   "file": "29-p4-6.html",
+   "title": "கான்பரென்ஸ் அங்கத்தினர்களுக்கு எழுதிய கடிதங்களும் மறுப்புகளும்",
+   "start": 1152,
+   "end": 1274,
+   "label_start": "1014",
+   "label_end": "1136"
+  },
+  {
+   "n": 30,
+   "slug": "p4-7",
+   "part": "p4",
+   "file": "30-p4-7.html",
+   "title": "சுருதிகளின் விவாதமும் தஞ்சை சங்கீத வித்யா மகாஜன சங்கமும்",
+   "start": 1275,
+   "end": 1331,
+   "label_start": "1137",
+   "label_end": "1189"
+  },
+  {
+   "n": 31,
+   "slug": "back-1",
+   "part": "back",
+   "file": "31-back-1.html",
+   "title": "புத்தகத்தோடு சேர்ந்து வரவேண்டியவை",
+   "start": 1332,
+   "end": 1350,
+   "label_start": "1190",
+   "label_end": "1206b"
+  },
+  {
+   "n": 32,
+   "slug": "back-2",
+   "part": "back",
+   "file": "32-back-2.html",
+   "title": "முடிவுரை",
+   "start": 1351,
+   "end": 1352,
+   "label_start": "1207",
+   "label_end": "1208"
+  },
+  {
+   "n": 33,
+   "slug": "back-3",
+   "part": "back",
+   "file": "33-back-3.html",
+   "title": "பிழைதிருத்தம்",
+   "start": 1353,
+   "end": 1356,
+   "label_start": "2",
+   "label_end": "4"
+  }
+ ]
+}
